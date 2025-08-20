@@ -1,0 +1,7 @@
+services:
+  wine-vue-front:
+    build:
+      context: .
+      target: dev
+    container_name: wine-vue-front-devcontainer
+    
